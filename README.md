@@ -1,4 +1,4 @@
-# SentinelSOC-AI
+<img width="1402" height="786" alt="image" src="https://github.com/user-attachments/assets/37e47028-5a7a-4973-bc76-f20766a65f78" /># SentinelSOC-AI
 An advanced AI-powered SOC Dashboard featuring MITRE ATT&amp;CK mapping, automated incident response workflows, and real-time attack chain visualization.
 # 🛡️ SentinelSOC: AI-Driven Enterprise Security Operations Center
 
